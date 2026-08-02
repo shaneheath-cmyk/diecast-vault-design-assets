@@ -1,0 +1,32 @@
+{
+  "project": "Diecast Vault",
+  "target": "Base44",
+  "generated": "2026-08-02",
+  "assets": [
+    {
+      "path": "assets/diecast-vault-background.png",
+      "role": "production-background",
+      "usage": "Full-page cover background"
+    },
+    {
+      "path": "references/brand-tabs-interface.png",
+      "role": "design-reference",
+      "usage": "Rebuild tabs and Add Item button as live UI"
+    },
+    {
+      "path": "references/automotive-stat-cards.png",
+      "role": "design-reference",
+      "usage": "Rebuild metric cards and automotive icons as live UI"
+    },
+    {
+      "path": "references/collection-value-chart.png",
+      "role": "design-reference",
+      "usage": "Rebuild chart and filters as live UI"
+    }
+  ],
+  "constraints": [
+    "Do not flatten functional UI into screenshots",
+    "Do not reproduce third-party logos",
+    "Maintain accessible contrast and keyboard operation"
+  ]
+}
